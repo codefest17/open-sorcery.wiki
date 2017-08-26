@@ -2,7 +2,7 @@
 
 These are the general rules and guidelines that need to be followed while participating in the event:
 
-+ At all times, the rules of the open source [__code of conduct__](https://www.contributor-covenant.org/) must be adhered to strictly by the participants. __Failure to do so will result in immediate disqualification__
++ At all times, the rules of the open source [__code of conduct__](https://github.com/codefest17/open-sorcery/blob/master/CODE_OF_CONDUCT.md) must be adhered to strictly by the participants. __Failure to do so will result in immediate disqualification__
 + All participants must specify their __working GitHub ID__ on the Website
 + __No teams__ are allowed. The contributions in the committed code must be from a single participant
 + The __coding standards__ of the particular project/repository which the issue belongs to must be followed
